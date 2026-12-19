@@ -1,38 +1,31 @@
-[readme(1).md](https://github.com/user-attachments/files/36586597/readme.1.md)
-<div align="center" dir="rtl">
+[readme.md](https://github.com/user-attachments/files/36586645/readme.md)
+<div align="center">
 
-  <!-- بنر گرافیکی موج‌دار بالای صفحه -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:060913,50:0f1b3d,100:1e3a8a&height=210&section=header&text=Programming%20Languages%20Atlas&fontSize=38&fontColor=38bdf8&fontAlignY=38&desc=Interactive%203D%20Encyclopedia%20%26%20Live%20Code%20Runner&descAlignY=60&descColor=93c5fd&descSize=17" width="100%" alt="Programming Languages Atlas Banner" />
+<!-- Header Graphic Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:060913,50:0f172a,100:1e3a8a&height=210&section=header&text=دانشنامه%20زبان‌های%20برنامه‌نویسی&fontSize=38&fontColor=38bdf8&animation=fadeIn&fontAlignY=38&desc=تجربه‌ای%20سه‌بعدی%20و%20تعاملی%20روی%20وب&descSize=18&descColor=93c5fd&descAlignY=62" width="100%" alt="Header Banner" />
 
-  <br />
+<br />
 
-  <!-- نشان‌های گرافیکی مدرن با متن انگلیسی تمیز -->
-  <p align="center">
-    <a href="https://yasinsheykhabdi.github.io/programming-languages/" target="_blank">
-      <img src="https://img.shields.io/badge/LIVE_SITE-ONLINE-10b981?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0f172a" alt="Live Site Online" />
-    </a>
-    <img src="https://img.shields.io/badge/48_LANGUAGES-CATALOG-38bdf8?style=for-the-badge&logo=codeblocks&logoColor=white&labelColor=0f172a" alt="48 Languages" />
-    <img src="https://img.shields.io/badge/CODE_RUNNER-INTERACTIVE-8b5cf6?style=for-the-badge&logo=visualstudiocode&logoColor=white&labelColor=0f172a" alt="Interactive Code Runner" />
-    <img src="https://img.shields.io/badge/3D_SCENE-THREE.JS-0ea5e9?style=for-the-badge&logo=threedotjs&logoColor=white&labelColor=0f172a" alt="Three.js 3D Scene" />
-    <img src="https://img.shields.io/badge/HOSTED_ON-GITHUB_PAGES-6366f1?style=for-the-badge&logo=github&logoColor=white&labelColor=0f172a" alt="Hosted on GitHub Pages" />
-  </p>
+<!-- Modern For-The-Badge English Badges -->
+<a href="https://yasinsheykhabdi.github.io/programming-languages/" target="_blank">
+  <img src="https://img.shields.io/badge/LIVE_SITE-ONLINE-10b981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Site Online" />
+</a>
+<img src="https://img.shields.io/badge/LANGUAGES-48-0ea5e9?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="48 Languages" />
+<img src="https://img.shields.io/badge/3D_ENGINE-THREE.JS-6366f1?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js 3D Engine" />
+<img src="https://img.shields.io/badge/CODE_RUNNER-IN--BROWSER-8b5cf6?style=for-the-badge&logo=webassembly&logoColor=white" alt="In-Browser Code Runner" />
+<img src="https://img.shields.io/badge/HOSTED_ON-GITHUB_PAGES-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="Hosted on GitHub Pages" />
 
-  <br />
+<br /><br />
 
-  <!-- دکمه اصلی ورود مستقیم به سایت -->
-  <a href="https://yasinsheykhabdi.github.io/programming-languages/" target="_blank">
-    <img src="https://img.shields.io/badge/OPEN_LIVE_WEBSITE_%E2%86%92-LAUNCH_NOW-0284c7?style=for-the-badge&logo=rocket&logoColor=white&labelColor=0c1224" height="44" alt="Open Live Website" />
-  </a>
+<a href="https://yasinsheykhabdi.github.io/programming-languages/" target="_blank">
+  <img src="https://img.shields.io/badge/LAUNCH_INTERACTIVE_SITE-0284c7?style=for-the-badge&logo=rocket&logoColor=white" height="42" alt="Launch Interactive Site" />
+</a>
 
-  <br /><br />
-
-  <p><strong>بدون نیاز به نصب یا دانلود — فقط کلیک کنید و مستقیم در مرورگر ببینید!</strong></p>
+<p><b>بدون نیاز به نصب یا دانلود — فقط کلیک کنید و مستقیم در مرورگر ببینید!</b></p>
 
 </div>
 
 ---
-
-<div dir="rtl">
 
 ## این وب‌سایت چیست؟
 
@@ -61,37 +54,36 @@
 | **تابعی و هم‌روند** | Haskell · Elixir · Erlang · Clojure · F# · OCaml · Lisp · Prolog |
 | **کلاسیک، شل و تخصصی** | Bash · PowerShell · Solidity · Fortran · COBOL · Scratch · Verilog |
 
+## ورود مستقیم به سایت
+
+<div align="center">
+
+<a href="https://yasinsheykhabdi.github.io/programming-languages/" target="_blank">
+  <img src="https://img.shields.io/badge/OPEN_WEBSITE-https%3A%2F%2Fyasinsheykhabdi.github.io%2Fprogramming--languages%2F-0ea5e9?style=for-the-badge&logo=githubpages&logoColor=white" alt="Open Website" />
+</a>
+
 </div>
 
----
+## سازنده و توسعه‌دهنده
 
-<div align="center" dir="rtl">
+<div align="center">
 
-  ## ورود مستقیم به سایت
+<a href="https://github.com/yasinsheykhabdi" target="_blank">
+  <img src="https://github.com/yasinsheykhabdi.png?size=110" width="96" height="96" style="border-radius: 50%;" alt="Yasin Sheykhabdi" />
+</a>
 
-  <h3><a href="https://yasinsheykhabdi.github.io/programming-languages/" target="_blank">https://yasinsheykhabdi.github.io/programming-languages/</a></h3>
+### یاسین شیخ‌عبدی (Yasin Sheykhabdi)
 
-  <br />
+<a href="https://github.com/yasinsheykhabdi" target="_blank">
+  <img src="https://img.shields.io/badge/GITHUB-@yasinsheykhabdi-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
+</a>
+<a href="https://www.researcherweb.ir" target="_blank">
+  <img src="https://img.shields.io/badge/WEBSITE-researcherweb.ir-4f46e5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Personal Website" />
+</a>
 
-  ## سازنده و توسعه‌دهنده
+<br />
 
-  <img src="https://github.com/yasinsheykhabdi.png?size=120" width="96" height="96" style="border-radius: 50%;" alt="Yasin Sheykhabdi" />
-
-  <h3>یاسین شیخ‌عبدی</h3>
-  <p><strong>Yasin Sheykhabdi</strong></p>
-
-  <p align="center">
-    <a href="https://github.com/yasinsheykhabdi" target="_blank">
-      <img src="https://img.shields.io/badge/GITHUB-@yasinsheykhabdi-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
-    </a>
-    <a href="https://www.researcherweb.ir" target="_blank">
-      <img src="https://img.shields.io/badge/WEBSITE-researcherweb.ir-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Personal Website" />
-    </a>
-  </p>
-
-  <br />
-
-  <!-- بنر موج‌دار پایین صفحه -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:0f1b3d,100:060913&height=110&section=footer" width="100%" alt="Footer Wave" />
+<!-- Footer Graphic Wave -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:0f172a,100:060913&height=110&section=footer" width="100%" alt="Footer Wave" />
 
 </div>
